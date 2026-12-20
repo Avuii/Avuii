@@ -1,4 +1,3 @@
-
 name: Generate Pac-Man Contribution Graph
 
 on:
@@ -51,27 +50,29 @@ jobs:
 
           FONT = 'Segoe UI, Helvetica, Arial, sans-serif'
           BG = '#0D1117'
-          EMPTY = '#1E1B2E'
+          EMPTY = '#1A1F36'
 
           PALETTE = [
-              '#1E1B2E',
-              '#2A163F',
-              '#6D28D9',
-              '#A78BFA',
-              '#E879F9'
+              '#1A1F36',  # empty
+              '#2563EB',  # low activity - blue
+              '#7C3AED',  # medium activity - strong violet
+              '#C026D3',  # high activity - vivid pink-violet
+              '#F472B6'   # very high activity - pink
           ]
 
           COLOR_MAP = {
               '#161b22': EMPTY,
               '#0d1117': EMPTY,
-              '#0e4429': '#2A163F',
-              '#006d32': '#6D28D9',
-              '#26a641': '#A78BFA',
-              '#39d353': '#E879F9',
-              '#9be9a8': '#F0ABFC',
-              '#216e39': '#8B5CF6',
-              '#30a14e': '#C084FC',
-              '#40c463': '#E879F9',
+
+              '#0e4429': '#2563EB',
+              '#006d32': '#7C3AED',
+              '#26a641': '#C026D3',
+              '#39d353': '#F472B6',
+
+              '#9be9a8': '#F9A8D4',
+              '#216e39': '#4F46E5',
+              '#30a14e': '#A855F7',
+              '#40c463': '#EC4899',
           }
 
           paths = list(Path('dist').glob('*.svg'))
